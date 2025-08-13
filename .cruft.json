@@ -1,0 +1,15 @@
+{
+  "template": "https://github.com/LuxF3rre/cookiecutter_python",
+  "commit": "daec2d8a027674fe67db2856aeb8da0f3998ee6e",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "project_name": "sejm_warehouse",
+      "project_description": "",
+      "project_slug": "sejm_warehouse",
+      "_template": "https://github.com/LuxF3rre/cookiecutter_python",
+      "_commit": "daec2d8a027674fe67db2856aeb8da0f3998ee6e"
+    }
+  },
+  "directory": null
+}
